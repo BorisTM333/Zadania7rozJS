@@ -1,0 +1,19 @@
+7.1
+
+1. Wartość b to 20, bo zmienne a i b przechowują wartości prymitywne, które są kopiowane niezależnie. Zmiana b nie wpływa na a.
+
+2. Wartość x.value to 20, bo zmienne x i y przechowują tę samą referencję do obiektu w pamięci. Zmiana włóaściwości poprzez y modyfikuje wspólny obiekt, a zmiana jest widoczna również przez x.
+
+3. tablica arr1 będzie miała 4 elementy, bo zmienne arr1 i arr2 przechowują tę samą referencję do tablicy. Użycie arr2.push(4) modyfikuje wspólną tablicę, dodając czwarty element.
+
+4. x i y wskazujją na ten sam obiekt
+
+arr1 i arr2 wskazują na tę samą tablicę
+
+5. Róznica polega na typie danych i mechanizmie przypisanie 
+
+b = 20
+Zmienia bezpośrednio wartość w zmiennej b. Nie wpływa na inne zmienne.
+
+y.value = 20
+Zmienia zawartośc obiektu w pamięci, na który wskazuje y. Zmiana jest widoczna przez wszystkie zmienne wskazujące na ten sam obiekt np. x
